@@ -1,0 +1,12 @@
+streamlit
+google-generativeai
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+speechrecognition
+gtts
+langdetect
+python-dotenv
+reportlab
